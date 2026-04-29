@@ -1,0 +1,6 @@
+{
+  "name": "SubShield AI",
+  "description": "Advanced subdomain vulnerability scanner with real-time AI analysis and detailed security reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Real-time terminal scanning", "AI Vulnerability Analysis", "Security Health Dashboard"]
+}
